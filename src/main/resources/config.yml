@@ -1,0 +1,555 @@
+settings:
+  timezone: "Europe/Istanbul"
+  cooldown-hours: 20
+  claim-window-hours: 24
+
+gui:
+  title: "&8Gunluk Seri Menusu"
+  vip-title: "&6VIP Gunluk Seri"
+
+notifications:
+  login-reminder:
+    enabled: true
+    delay-seconds: 20
+  streak-warning:
+    enabled: true
+    warning-times:
+      - 120
+      - 60
+      - 30
+      - 10
+
+sounds:
+  reward-claim:
+    enabled: true
+    sound: "ENTITY_PLAYER_LEVELUP"
+    volume: 1.0
+    pitch: 1.2
+  gui-click:
+    enabled: true
+    sound: "UI_BUTTON_CLICK"
+    volume: 0.5
+    pitch: 1.0
+  streak-reset:
+    enabled: true
+    sound: "ENTITY_VILLAGER_NO"
+    volume: 1.0
+    pitch: 0.8
+
+effects:
+  reward-claim:
+    enabled: true
+    particle: "VILLAGER_HAPPY"
+    count: 30
+
+heads:
+  available: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWRjMzZjOWNiNTBhNTI3YWE1NTYwN2EwZGY3MTg1YWQyMGFhYmFhOTAzZThkOWFiZmM3ODI2MDcwNTU0MGRlZiJ9fX0="
+  claimed: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzczYjM1NWM5MWJjYzQyMjA4OWQwM2Y1NDY5ODdlMWE3MWVlNzc1OWY0YzdkNTdlZDU5ODgyY2U4YmM2MTM3NCJ9fX0="
+  locked: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTdjNWI3YjM1NWFkZWM2MjE3YzQ5MTZlNjU4MDYxNDVjZmNiZjk3OGJhMmJkODMzMTU5NGM1OTBhODA4OWE0MCJ9fX0="
+  close: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjc1NDgzNjJhMjRjMGZhODQ1M2U0ZDkzZTY4YzU5NjlkZGJkZTU3YmY2NjY2YzAzMTljMWVkMWU4NGQ4OTA2NSJ9fX0="
+  streak-info: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGFiYTBkMmU0YzI5YmQ1NDU1NmI1ZGIwOGFjZjhjZTQ4NjVlYzJjMmJmMmVjNGIwM2YyNzUwYzdiNjc4OWRlNCJ9fX0="
+
+milestones:
+  enabled: true
+  days:
+    - 7
+    - 14
+    - 30
+  rewards:
+    7:
+      commands:
+        - "broadcast &6[lbDailyRewards] &e%player% &77 gunluk serisine ulasti!"
+    14:
+      commands:
+        - "broadcast &6[lbDailyRewards] &e%player% &714 gunluk serisine ulasti!"
+    30:
+      commands:
+        - "broadcast &6[lbDailyRewards] &e%player% &730 gunluk seriyi tamamladi! Efsane!"
+        - "give %player% diamond 5"
+
+rewards:
+  normal:
+    1:
+      display-name: "&e1. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a2000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 2000"
+    2:
+      display-name: "&e2. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a4000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 4000"
+    3:
+      display-name: "&e3. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a6000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 6000"
+    4:
+      display-name: "&e4. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a8000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 8000"
+    5:
+      display-name: "&e5. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a10000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 10000"
+    6:
+      display-name: "&e6. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a12000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 12000"
+    7:
+      display-name: "&6&l7. Gunun Odulu &e*"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a14000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 14000"
+    8:
+      display-name: "&e8. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a16000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 16000"
+    9:
+      display-name: "&e9. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a18000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 18000"
+    10:
+      display-name: "&e10. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a20000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 20000"
+    11:
+      display-name: "&e11. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a22000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 22000"
+    12:
+      display-name: "&e12. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a24000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 24000"
+    13:
+      display-name: "&e13. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a26000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 26000"
+    14:
+      display-name: "&6&l14. Gunun Odulu &e*"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a28000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 28000"
+    15:
+      display-name: "&e15. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a30000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 30000"
+    16:
+      display-name: "&e16. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a32000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 32000"
+    17:
+      display-name: "&e17. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a34000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 34000"
+    18:
+      display-name: "&e18. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a36000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 36000"
+    19:
+      display-name: "&e19. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a38000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 38000"
+    20:
+      display-name: "&e20. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a40000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 40000"
+    21:
+      display-name: "&e21. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a42000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 42000"
+    22:
+      display-name: "&e22. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a44000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 44000"
+    23:
+      display-name: "&e23. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a46000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 46000"
+    24:
+      display-name: "&e24. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a48000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 48000"
+    25:
+      display-name: "&e25. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a50000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 50000"
+    26:
+      display-name: "&e26. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a52000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 52000"
+    27:
+      display-name: "&e27. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a54000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 54000"
+    28:
+      display-name: "&e28. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a56000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 56000"
+    29:
+      display-name: "&e29. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a58000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 58000"
+    30:
+      display-name: "&6&l30. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6Odul: &aAnahtar &7ve &a60000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 60000"
+        - "broadcast &6[lbDailyRewards] &e%player% &730 gunluk serisini tamamladi!"
+
+  vip:
+    1:
+      display-name: "&6VIP 1. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a4000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 4000"
+    2:
+      display-name: "&6VIP 2. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a8000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 8000"
+    3:
+      display-name: "&6VIP 3. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a12000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 12000"
+    4:
+      display-name: "&6VIP 4. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a16000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 16000"
+    5:
+      display-name: "&6VIP 5. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a20000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 20000"
+    6:
+      display-name: "&6VIP 6. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a24000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 24000"
+    7:
+      display-name: "&6&lVIP 7. Gunun Odulu &e*"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a28000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 28000"
+    8:
+      display-name: "&6VIP 8. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a32000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 32000"
+    9:
+      display-name: "&6VIP 9. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a36000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 36000"
+    10:
+      display-name: "&6VIP 10. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a40000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 40000"
+    11:
+      display-name: "&6VIP 11. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a44000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 44000"
+    12:
+      display-name: "&6VIP 12. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a48000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 48000"
+    13:
+      display-name: "&6VIP 13. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a52000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 52000"
+    14:
+      display-name: "&6&lVIP 14. Gunun Odulu &e*"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a56000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 56000"
+    15:
+      display-name: "&6VIP 15. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a60000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 60000"
+    16:
+      display-name: "&6VIP 16. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a64000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 64000"
+    17:
+      display-name: "&6VIP 17. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a68000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 68000"
+    18:
+      display-name: "&6VIP 18. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a72000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 72000"
+    19:
+      display-name: "&6VIP 19. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a76000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 76000"
+    20:
+      display-name: "&6VIP 20. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a80000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 80000"
+    21:
+      display-name: "&6VIP 21. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a84000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 84000"
+    22:
+      display-name: "&6VIP 22. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a88000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 88000"
+    23:
+      display-name: "&6VIP 23. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a92000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 92000"
+    24:
+      display-name: "&6VIP 24. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a96000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 96000"
+    25:
+      display-name: "&6VIP 25. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a100000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 100000"
+    26:
+      display-name: "&6VIP 26. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a104000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 104000"
+    27:
+      display-name: "&6VIP 27. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a108000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 108000"
+    28:
+      display-name: "&6VIP 28. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a112000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 112000"
+    29:
+      display-name: "&6VIP 29. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a116000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 116000"
+    30:
+      display-name: "&6&lVIP 30. Gunun Odulu"
+      items:
+        - material: CHEST
+          display-name: "&6VIP Odul: &aAnahtar &7ve &a120000 TL"
+      commands:
+        - "crates key give %player% gunluk"
+        - "eco give %player% 120000"
+        - "broadcast &6[lbDailyRewards] &e%player% &7VIP 30 gunluk serisini tamamladi! Efsane!"

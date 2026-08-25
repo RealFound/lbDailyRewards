@@ -1,0 +1,35 @@
+prefix: "&8[&6lbDailyRewards&8] &r"
+
+no-permission: "&cBunu yapmak icin yetkin yok."
+player-not-found: "&cOyuncu bulunamadi: &e%player%"
+invalid-usage: "&cKullanim: &e%usage%"
+invalid-day: "&cGecersiz gun: &e%day%"
+reloaded: "&aDailyRewards yeniden yuklendi."
+
+reward-claimed: "&aOdulunu aldin! &7Seri: &e%streak% Gun"
+reward-next: "&7Siradaki odul: &eGun %next-day% &7(&e%time-left% &7sonra)"
+reward-already-claimed: "&cBu gunun odulunu zaten aldin."
+reward-not-available: "&cBu odulu henuz alamazsin."
+
+inventory-full: "&cEnvanterinde yeterli bosluk yok."
+
+streak-reset: "&cSerin sona erdi. &7Gun 1'den tekrar basliyor."
+streak-continues: "&aSerin devam ediyor! &7Seri: &e%streak% Gun"
+
+milestone-reached: "&6%streak% gunluk seriye ulastin!"
+
+login-reminder: "&eGunluk odulunu almadin. &7Serin bekliyor. &e/daily"
+
+streak-warning: "&cSerin bitmesine &e%time% &ckaldi!"
+streak-warning-critical: "&4Dikkat! &cSerin bitmesine &e%time% &ckaldi. Hemen al: /daily"
+
+admin-reset-success: "&e%player% &aadli oyuncunun serisi sifirlandi."
+admin-give-success: "&e%player% &aadli oyuncuya Gun &e%day% &aodulu verildi."
+admin-give-streak-note: "&7Bu islem oyuncunun serisini etkilemedi."
+
+close-button-name: "&cKapat"
+close-button-lore:
+  - "&7Menuyu kapatir."
+
+prev-page-name: "&eOnceki Sayfa"
+next-page-name: "&eSonraki Sayfa"

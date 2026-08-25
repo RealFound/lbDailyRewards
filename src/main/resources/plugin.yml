@@ -1,0 +1,26 @@
+name: lbDailyRewards
+version: '${project.version}'
+main: lbdev.lbdailyrewards.LbDailyRewards
+api-version: '1.21'
+description: Advanced Daily Rewards & Streak System for Paper 1.21.4
+authors: [lbdev]
+
+commands:
+  dailyrewards:
+    description: Open the Daily Rewards GUI
+    usage: /dailyrewards [reload|reset|give]
+    aliases: [daily, dr]
+
+permissions:
+  dailyrewards.use:
+    description: Allows player to use /dailyrewards
+    default: true
+  dailyrewards.vip:
+    description: Gives player access to VIP reward pool
+    default: false
+  dailyrewards.admin:
+    description: Allows access to admin subcommands
+    default: op
+  dailyrewards.reload:
+    description: Allows /dailyrewards reload
+    default: op
